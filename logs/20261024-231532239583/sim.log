@@ -1,0 +1,8 @@
+23:15:32 [simulator: 59 ] DEBUG    >>> Creating 4 machines on shopfloor 
+23:15:32 [simulator: 63 ] DEBUG    >>> Initializing event narrator, machine breakdown: False, processing time variability: False
+23:15:32 [event: 35 ] DEBUG    >>> Event narrator created
+23:15:32 [event: 38 ] DEBUG    >>> Random seed is specified, seed: 42
+23:15:32 [event: 54 ] DEBUG    >>> The expected utilization rate (excluding machine down time) is: [85.0%]
+23:15:32 [event: 55 ] DEBUG    >>> Converted expected interval between job arrival is: [6.470588235294118] (m_no: [4], pt_range: [3, 8], exp_pt: [5.5])
+23:15:32 [event: 84 ] INFO     >>> Machine use [FIFO] sequencing rule
+23:15:32 [event: 105] DEBUG    >>> Machine breakdown is disabled.
