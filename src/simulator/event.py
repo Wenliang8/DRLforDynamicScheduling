@@ -112,22 +112,24 @@ class Narrator:
         from src.simulator.agv_env import AGVEnv
         from src.simulator.transport_manager import TransportManager
 
-        # At initialization, NO JOBS EXIST YET → pass empty list
-        self.agv_env = AGVEnv(num_agvs=2)
-
         # Temporary DQN dimensions (will update later when jobs arrive)
-        state_dim = len(self.agv_env.get_state())
-        action_dim = self.agv_env.num_agvs + 1   # AGV0, AGV1, WAIT  # placeholder
+        num_agvs = kwargs.get('num_agvs', 2)
+        self.agv_env = AGVEnv(num_agvs=num_agvs)
+
+        # Enriched Semi-MDP dimensions: 4 features per AGV + 5 task/time features
+        state_dim = 4 * num_agvs + 5
+        action_dim = num_agvs
 
         self.agv_agent = DQNAgent(state_dim, action_dim)
-        self.agv_agent.memory = []   # clear replay buffer to remove old invalid actions
+        self.agv_agent.memory = []
 
-        # Create DQN-based TransportManager
+        # Create DQN-based TransportManager with SimPy env reference
         self.transport_manager = TransportManager(
             agv_env=self.agv_env,
             agent=self.agv_agent,
             decode_action=decode_action,
-            num_agvs=2
+            num_agvs=num_agvs,
+            env=self.env
         )
 
         # Machine instances initialization

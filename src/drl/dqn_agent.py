@@ -4,6 +4,7 @@ import torch.optim as optim
 import random
 import numpy as np
 
+
 class DQN(nn.Module):
     def __init__(self, state_dim, action_dim):
         super().__init__()
@@ -18,6 +19,7 @@ class DQN(nn.Module):
     def forward(self, x):
         return self.net(x)
 
+
 class DQNAgent:
     def __init__(self, state_dim, action_dim, lr=1e-3, gamma=0.99):
         self.action_dim = action_dim
@@ -28,10 +30,13 @@ class DQNAgent:
 
         self.model = DQN(state_dim, action_dim)
         self.target_model = DQN(state_dim, action_dim)
+        self.target_model.load_state_dict(self.model.state_dict())
         self.optimizer = optim.Adam(self.model.parameters(), lr=lr)
 
         self.memory = []
         self.batch_size = 64
+        self.train_steps = 0
+        self.target_update_freq = 50
 
     def select_action(self, state):
         if random.random() < self.epsilon:
@@ -46,7 +51,7 @@ class DQNAgent:
             self.memory.pop(0)
 
     def train(self):
-        if len(self.memory) < self.batch_size * 10:
+        if len(self.memory) < self.batch_size:
             return
 
         batch = random.sample(self.memory, self.batch_size)
@@ -62,7 +67,6 @@ class DQNAgent:
         next_q = self.target_model(ns).max(1)[0]
 
         target = r + self.gamma * next_q * (1 - done)
-
         q_selected = q_values.gather(1, a.unsqueeze(1)).squeeze()
 
         loss = (q_selected - target.detach()).pow(2).mean()
@@ -72,7 +76,11 @@ class DQNAgent:
         torch.nn.utils.clip_grad_norm_(self.model.parameters(), 1.0)
         self.optimizer.step()
 
+        self.train_steps += 1
+        if self.train_steps % self.target_update_freq == 0:
+            self.update_target()
+
         self.epsilon = max(self.epsilon_min, self.epsilon * self.epsilon_decay)
-        
+
     def update_target(self):
         self.target_model.load_state_dict(self.model.state_dict())

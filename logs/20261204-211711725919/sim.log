@@ -1,0 +1,224 @@
+21:17:11 [simulator: 59 ] DEBUG    >>> Creating 4 machines on shopfloor 
+21:17:11 [simulator: 63 ] DEBUG    >>> Initializing event narrator, machine breakdown: False, processing time variability: False
+21:17:11 [event: 35 ] DEBUG    >>> Event narrator created
+21:17:11 [event: 38 ] DEBUG    >>> Random seed is specified, seed: 42
+21:17:11 [event: 54 ] DEBUG    >>> The expected utilization rate (excluding machine down time) is: [50.0%]
+21:17:11 [event: 55 ] DEBUG    >>> Converted expected interval between job arrival is: [11.0] (m_no: [4], pt_range: [3, 8], exp_pt: [5.5])
+21:17:11 [event: 84 ] INFO     >>> Machine use [FIFO] sequencing rule
+21:17:11 [event: 105] DEBUG    >>> Machine breakdown is disabled.
+21:17:12 [machine: 162] INFO     >>> 0 > IDL on: Machine 0 became idle
+21:17:12 [machine: 162] INFO     >>> 0 > IDL on: Machine 1 became idle
+21:17:12 [machine: 162] INFO     >>> 0 > IDL on: Machine 2 became idle
+21:17:12 [machine: 162] INFO     >>> 0 > IDL on: Machine 3 became idle
+21:17:12 [job: 50 ] INFO     >>> 26.0 > Job 0 created, trajectory: [1 3 0 2], exp.pt: [3.0, 7.0, 6.0, 7.0], actual pt: [3.0, 7.0, 6.0, 7.0], due: 60.0
+21:17:12 [machine: 193] INFO     >>> 26.0 > IN: Job 0 arrived at Machine 1, current status idle, queue: [0]
+21:17:12 [machine: 170] INFO     >>> 26.0 > IDL off: Machine 1 replenished
+21:17:12 [machine: 138] DEBUG    >>> 26.0 > Passive. Machine 1 process Job 0, expected PT: 3, actual: 3
+21:17:12 [machine: 143] INFO     >>> 29.0 > OUT: Job 0 left Machine 1
+21:17:12 [machine: 162] INFO     >>> 29.0 > IDL on: Machine 1 became idle
+21:17:12 [machine: 193] INFO     >>> 38.0 > IN: Job 0 arrived at Machine 3, current status idle, queue: [0]
+21:17:12 [machine: 170] INFO     >>> 38.0 > IDL off: Machine 3 replenished
+21:17:12 [machine: 138] DEBUG    >>> 38.0 > Passive. Machine 3 process Job 0, expected PT: 7, actual: 7
+21:17:12 [machine: 143] INFO     >>> 45.0 > OUT: Job 0 left Machine 3
+21:17:12 [machine: 162] INFO     >>> 45.0 > IDL on: Machine 3 became idle
+21:17:12 [job: 50 ] INFO     >>> 52.0 > Job 1 created, trajectory: [2 3 1 0], exp.pt: [7.0, 4.0, 7.0, 7.0], actual pt: [7.0, 4.0, 7.0, 7.0], due: 86.0
+21:17:12 [machine: 193] INFO     >>> 52.0 > IN: Job 1 arrived at Machine 2, current status idle, queue: [1]
+21:17:12 [machine: 170] INFO     >>> 52.0 > IDL off: Machine 2 replenished
+21:17:12 [machine: 138] DEBUG    >>> 52.0 > Passive. Machine 2 process Job 1, expected PT: 7, actual: 7
+21:17:12 [machine: 143] INFO     >>> 59.0 > OUT: Job 1 left Machine 2
+21:17:12 [machine: 162] INFO     >>> 59.0 > IDL on: Machine 2 became idle
+21:17:12 [machine: 193] INFO     >>> 63.0 > IN: Job 0 arrived at Machine 0, current status idle, queue: [0]
+21:17:12 [machine: 170] INFO     >>> 63.0 > IDL off: Machine 0 replenished
+21:17:12 [machine: 138] DEBUG    >>> 63.0 > Passive. Machine 0 process Job 0, expected PT: 6, actual: 6
+21:17:12 [machine: 193] INFO     >>> 65.0 > IN: Job 1 arrived at Machine 3, current status idle, queue: [1]
+21:17:12 [machine: 170] INFO     >>> 65.0 > IDL off: Machine 3 replenished
+21:17:12 [machine: 138] DEBUG    >>> 65.0 > Passive. Machine 3 process Job 1, expected PT: 4, actual: 4
+21:17:12 [machine: 143] INFO     >>> 69.0 > OUT: Job 0 left Machine 0
+21:17:12 [machine: 162] INFO     >>> 69.0 > IDL on: Machine 0 became idle
+21:17:12 [machine: 143] INFO     >>> 69.0 > OUT: Job 1 left Machine 3
+21:17:12 [machine: 162] INFO     >>> 69.0 > IDL on: Machine 3 became idle
+21:17:12 [job: 50 ] INFO     >>> 78.0 > Job 2 created, trajectory: [1 2 0 3], exp.pt: [7.0, 7.0, 3.0, 8.0], actual pt: [7.0, 7.0, 3.0, 8.0], due: 115.0
+21:17:12 [machine: 193] INFO     >>> 78.0 > IN: Job 2 arrived at Machine 1, current status idle, queue: [2]
+21:17:12 [machine: 170] INFO     >>> 78.0 > IDL off: Machine 1 replenished
+21:17:12 [machine: 138] DEBUG    >>> 78.0 > Passive. Machine 1 process Job 2, expected PT: 7, actual: 7
+21:17:12 [job: 50 ] INFO     >>> 81.0 > Job 3 created, trajectory: [1 2 3 0], exp.pt: [5.0, 3.0, 5.0, 8.0], actual pt: [5.0, 3.0, 5.0, 8.0], due: 107.0
+21:17:12 [machine: 193] INFO     >>> 81.0 > IN: Job 3 arrived at Machine 1, current status processing, queue: [2, 3]
+21:17:12 [job: 50 ] INFO     >>> 82.0 > Job 4 created, trajectory: [0 2 1 3], exp.pt: [5.0, 4.0, 4.0, 6.0], actual pt: [5.0, 4.0, 4.0, 6.0], due: 107.0
+21:17:12 [machine: 193] INFO     >>> 82.0 > IN: Job 4 arrived at Machine 0, current status idle, queue: [4]
+21:17:12 [machine: 170] INFO     >>> 82.0 > IDL off: Machine 0 replenished
+21:17:12 [machine: 138] DEBUG    >>> 82.0 > Passive. Machine 0 process Job 4, expected PT: 5, actual: 5
+21:17:12 [machine: 193] INFO     >>> 84.0 > IN: Job 0 arrived at Machine 2, current status idle, queue: [0]
+21:17:12 [machine: 193] INFO     >>> 84.0 > IN: Job 1 arrived at Machine 1, current status processing, queue: [2, 3, 1]
+21:17:12 [machine: 170] INFO     >>> 84.0 > IDL off: Machine 2 replenished
+21:17:12 [machine: 138] DEBUG    >>> 84.0 > Passive. Machine 2 process Job 0, expected PT: 7, actual: 7
+21:17:12 [machine: 143] INFO     >>> 85.0 > OUT: Job 2 left Machine 1
+21:17:12 [machine: 138] DEBUG    >>> 85.0 > Reactive. Machine 1 process Job 3, expected PT: 5, actual: 5
+21:17:12 [machine: 143] INFO     >>> 87.0 > OUT: Job 4 left Machine 0
+21:17:12 [machine: 162] INFO     >>> 87.0 > IDL on: Machine 0 became idle
+21:17:12 [machine: 193] INFO     >>> 89.0 > IN: Job 2 arrived at Machine 2, current status processing, queue: [0, 2]
+21:17:12 [machine: 143] INFO     >>> 90.0 > OUT: Job 3 left Machine 1
+21:17:12 [machine: 138] DEBUG    >>> 90.0 > Passive. Machine 1 process Job 1, expected PT: 7, actual: 7
+21:17:12 [machine: 143] INFO     >>> 91.0 > OUT: Job 0 left Machine 2
+21:17:12 [job: 100] INFO     >>> 91.0 > END: Job 0 completed
+21:17:12 [machine: 138] DEBUG    >>> 91.0 > Passive. Machine 2 process Job 2, expected PT: 7, actual: 7
+21:17:12 [machine: 193] INFO     >>> 95.0 > IN: Job 3 arrived at Machine 2, current status processing, queue: [2, 3]
+21:17:12 [machine: 193] INFO     >>> 96.0 > IN: Job 4 arrived at Machine 2, current status processing, queue: [2, 3, 4]
+21:17:12 [machine: 143] INFO     >>> 97.0 > OUT: Job 1 left Machine 1
+21:17:12 [machine: 162] INFO     >>> 97.0 > IDL on: Machine 1 became idle
+21:17:12 [job: 50 ] INFO     >>> 98.0 > Job 5 created, trajectory: [1 0 3 2], exp.pt: [7.0, 6.0, 4.0, 3.0], actual pt: [7.0, 6.0, 4.0, 3.0], due: 127.0
+21:17:12 [machine: 143] INFO     >>> 98.0 > OUT: Job 2 left Machine 2
+21:17:12 [machine: 193] INFO     >>> 98.0 > IN: Job 5 arrived at Machine 1, current status idle, queue: [5]
+21:17:12 [machine: 138] DEBUG    >>> 98.0 > Reactive. Machine 2 process Job 3, expected PT: 3, actual: 3
+21:17:12 [machine: 170] INFO     >>> 98.0 > IDL off: Machine 1 replenished
+21:17:12 [machine: 138] DEBUG    >>> 98.0 > Passive. Machine 1 process Job 5, expected PT: 7, actual: 7
+21:17:12 [machine: 143] INFO     >>> 101.0 > OUT: Job 3 left Machine 2
+21:17:12 [machine: 138] DEBUG    >>> 101.0 > Passive. Machine 2 process Job 4, expected PT: 4, actual: 4
+21:17:12 [machine: 193] INFO     >>> 103.0 > IN: Job 1 arrived at Machine 0, current status idle, queue: [1]
+21:17:12 [machine: 170] INFO     >>> 103.0 > IDL off: Machine 0 replenished
+21:17:12 [machine: 138] DEBUG    >>> 103.0 > Passive. Machine 0 process Job 1, expected PT: 7, actual: 7
+21:17:12 [machine: 193] INFO     >>> 104.0 > IN: Job 2 arrived at Machine 0, current status processing, queue: [1, 2]
+21:17:12 [machine: 143] INFO     >>> 105.0 > OUT: Job 5 left Machine 1
+21:17:12 [machine: 162] INFO     >>> 105.0 > IDL on: Machine 1 became idle
+21:17:12 [machine: 143] INFO     >>> 105.0 > OUT: Job 4 left Machine 2
+21:17:12 [machine: 162] INFO     >>> 105.0 > IDL on: Machine 2 became idle
+21:17:12 [machine: 193] INFO     >>> 108.0 > IN: Job 3 arrived at Machine 3, current status idle, queue: [3]
+21:17:12 [machine: 170] INFO     >>> 108.0 > IDL off: Machine 3 replenished
+21:17:12 [machine: 138] DEBUG    >>> 108.0 > Passive. Machine 3 process Job 3, expected PT: 5, actual: 5
+21:17:12 [machine: 143] INFO     >>> 110.0 > OUT: Job 1 left Machine 0
+21:17:12 [job: 100] INFO     >>> 110.0 > END: Job 1 completed
+21:17:12 [machine: 138] DEBUG    >>> 110.0 > Passive. Machine 0 process Job 2, expected PT: 3, actual: 3
+21:17:12 [machine: 193] INFO     >>> 111.0 > IN: Job 4 arrived at Machine 1, current status idle, queue: [4]
+21:17:12 [machine: 170] INFO     >>> 111.0 > IDL off: Machine 1 replenished
+21:17:12 [machine: 138] DEBUG    >>> 111.0 > Passive. Machine 1 process Job 4, expected PT: 4, actual: 4
+21:17:12 [machine: 143] INFO     >>> 113.0 > OUT: Job 3 left Machine 3
+21:17:12 [machine: 162] INFO     >>> 113.0 > IDL on: Machine 3 became idle
+21:17:12 [machine: 143] INFO     >>> 113.0 > OUT: Job 2 left Machine 0
+21:17:12 [machine: 162] INFO     >>> 113.0 > IDL on: Machine 0 became idle
+21:17:12 [job: 50 ] INFO     >>> 114.0 > Job 6 created, trajectory: [0 2 1 3], exp.pt: [5.0, 4.0, 8.0, 4.0], actual pt: [5.0, 4.0, 8.0, 4.0], due: 140.0
+21:17:12 [machine: 193] INFO     >>> 114.0 > IN: Job 5 arrived at Machine 0, current status idle, queue: [5]
+21:17:12 [machine: 193] INFO     >>> 114.0 > IN: Job 6 arrived at Machine 0, current status idle, queue: [5, 6]
+21:17:12 [machine: 170] INFO     >>> 114.0 > IDL off: Machine 0 replenished
+21:17:12 [machine: 138] DEBUG    >>> 114.0 > Reactive. Machine 0 process Job 5, expected PT: 6, actual: 6
+21:17:12 [machine: 143] INFO     >>> 115.0 > OUT: Job 4 left Machine 1
+21:17:12 [machine: 162] INFO     >>> 115.0 > IDL on: Machine 1 became idle
+21:17:12 [machine: 143] INFO     >>> 120.0 > OUT: Job 5 left Machine 0
+21:17:12 [machine: 138] DEBUG    >>> 120.0 > Passive. Machine 0 process Job 6, expected PT: 5, actual: 5
+21:17:12 [machine: 193] INFO     >>> 123.0 > IN: Job 4 arrived at Machine 3, current status idle, queue: [4]
+21:17:12 [machine: 170] INFO     >>> 123.0 > IDL off: Machine 3 replenished
+21:17:12 [machine: 138] DEBUG    >>> 123.0 > Passive. Machine 3 process Job 4, expected PT: 6, actual: 6
+21:17:12 [machine: 143] INFO     >>> 125.0 > OUT: Job 6 left Machine 0
+21:17:12 [machine: 162] INFO     >>> 125.0 > IDL on: Machine 0 became idle
+21:17:12 [machine: 193] INFO     >>> 127.0 > IN: Job 2 arrived at Machine 3, current status processing, queue: [4, 2]
+21:17:12 [machine: 193] INFO     >>> 128.0 > IN: Job 3 arrived at Machine 0, current status idle, queue: [3]
+21:17:12 [machine: 170] INFO     >>> 128.0 > IDL off: Machine 0 replenished
+21:17:12 [machine: 138] DEBUG    >>> 128.0 > Passive. Machine 0 process Job 3, expected PT: 8, actual: 8
+21:17:12 [machine: 143] INFO     >>> 129.0 > OUT: Job 4 left Machine 3
+21:17:12 [job: 100] INFO     >>> 129.0 > END: Job 4 completed
+21:17:12 [machine: 138] DEBUG    >>> 129.0 > Passive. Machine 3 process Job 2, expected PT: 8, actual: 8
+21:17:12 [machine: 193] INFO     >>> 132.0 > IN: Job 6 arrived at Machine 2, current status idle, queue: [6]
+21:17:12 [machine: 170] INFO     >>> 132.0 > IDL off: Machine 2 replenished
+21:17:12 [machine: 138] DEBUG    >>> 132.0 > Passive. Machine 2 process Job 6, expected PT: 4, actual: 4
+21:17:12 [machine: 143] INFO     >>> 136.0 > OUT: Job 3 left Machine 0
+21:17:12 [job: 100] INFO     >>> 136.0 > END: Job 3 completed
+21:17:12 [machine: 162] INFO     >>> 136.0 > IDL on: Machine 0 became idle
+21:17:12 [machine: 143] INFO     >>> 136.0 > OUT: Job 6 left Machine 2
+21:17:12 [machine: 162] INFO     >>> 136.0 > IDL on: Machine 2 became idle
+21:17:12 [machine: 143] INFO     >>> 137.0 > OUT: Job 2 left Machine 3
+21:17:12 [job: 100] INFO     >>> 137.0 > END: Job 2 completed
+21:17:12 [machine: 162] INFO     >>> 137.0 > IDL on: Machine 3 became idle
+21:17:12 [machine: 193] INFO     >>> 138.0 > IN: Job 5 arrived at Machine 3, current status idle, queue: [5]
+21:17:12 [machine: 170] INFO     >>> 138.0 > IDL off: Machine 3 replenished
+21:17:12 [machine: 138] DEBUG    >>> 138.0 > Passive. Machine 3 process Job 5, expected PT: 4, actual: 4
+21:17:12 [machine: 193] INFO     >>> 139.0 > IN: Job 6 arrived at Machine 1, current status idle, queue: [6]
+21:17:12 [machine: 170] INFO     >>> 139.0 > IDL off: Machine 1 replenished
+21:17:12 [machine: 138] DEBUG    >>> 139.0 > Passive. Machine 1 process Job 6, expected PT: 8, actual: 8
+21:17:12 [machine: 143] INFO     >>> 142.0 > OUT: Job 5 left Machine 3
+21:17:12 [machine: 162] INFO     >>> 142.0 > IDL on: Machine 3 became idle
+21:17:12 [machine: 143] INFO     >>> 147.0 > OUT: Job 6 left Machine 1
+21:17:12 [machine: 162] INFO     >>> 147.0 > IDL on: Machine 1 became idle
+21:17:12 [job: 50 ] INFO     >>> 148.0 > Job 7 created, trajectory: [0 1 3 2], exp.pt: [7.0, 3.0, 7.0, 7.0], actual pt: [7.0, 3.0, 7.0, 7.0], due: 182.0
+21:17:12 [machine: 193] INFO     >>> 148.0 > IN: Job 7 arrived at Machine 0, current status idle, queue: [7]
+21:17:12 [machine: 170] INFO     >>> 148.0 > IDL off: Machine 0 replenished
+21:17:12 [machine: 138] DEBUG    >>> 148.0 > Passive. Machine 0 process Job 7, expected PT: 7, actual: 7
+21:17:12 [job: 50 ] INFO     >>> 149.0 > Job 8 created, trajectory: [0 3 1 2], exp.pt: [6.0, 6.0, 5.0, 6.0], actual pt: [6.0, 6.0, 5.0, 6.0], due: 178.0
+21:17:12 [machine: 193] INFO     >>> 149.0 > IN: Job 8 arrived at Machine 0, current status processing, queue: [7, 8]
+21:17:12 [machine: 193] INFO     >>> 151.0 > IN: Job 5 arrived at Machine 2, current status idle, queue: [5]
+21:17:12 [machine: 170] INFO     >>> 151.0 > IDL off: Machine 2 replenished
+21:17:12 [machine: 138] DEBUG    >>> 151.0 > Passive. Machine 2 process Job 5, expected PT: 3, actual: 3
+21:17:12 [machine: 143] INFO     >>> 154.0 > OUT: Job 5 left Machine 2
+21:17:12 [job: 100] INFO     >>> 154.0 > END: Job 5 completed
+21:17:12 [machine: 162] INFO     >>> 154.0 > IDL on: Machine 2 became idle
+21:17:12 [machine: 143] INFO     >>> 155.0 > OUT: Job 7 left Machine 0
+21:17:12 [machine: 138] DEBUG    >>> 155.0 > Passive. Machine 0 process Job 8, expected PT: 6, actual: 6
+21:17:12 [machine: 193] INFO     >>> 156.0 > IN: Job 6 arrived at Machine 3, current status idle, queue: [6]
+21:17:12 [machine: 170] INFO     >>> 156.0 > IDL off: Machine 3 replenished
+21:17:12 [machine: 138] DEBUG    >>> 156.0 > Passive. Machine 3 process Job 6, expected PT: 4, actual: 4
+21:17:12 [machine: 143] INFO     >>> 160.0 > OUT: Job 6 left Machine 3
+21:17:12 [job: 100] INFO     >>> 160.0 > END: Job 6 completed
+21:17:12 [machine: 162] INFO     >>> 160.0 > IDL on: Machine 3 became idle
+21:17:12 [job: 50 ] INFO     >>> 161.0 > Job 9 created, trajectory: [3 2 0 1], exp.pt: [8.0, 5.0, 7.0, 6.0], actual pt: [8.0, 5.0, 7.0, 6.0], due: 198.0
+21:17:12 [machine: 143] INFO     >>> 161.0 > OUT: Job 8 left Machine 0
+21:17:12 [machine: 162] INFO     >>> 161.0 > IDL on: Machine 0 became idle
+21:17:12 [machine: 193] INFO     >>> 161.0 > IN: Job 9 arrived at Machine 3, current status idle, queue: [9]
+21:17:12 [machine: 170] INFO     >>> 161.0 > IDL off: Machine 3 replenished
+21:17:12 [machine: 138] DEBUG    >>> 161.0 > Passive. Machine 3 process Job 9, expected PT: 8, actual: 8
+21:17:12 [job: 50 ] INFO     >>> 162.0 > Job 10 created, trajectory: [3 2 0 1], exp.pt: [7.0, 6.0, 6.0, 3.0], actual pt: [7.0, 6.0, 6.0, 3.0], due: 189.0
+21:17:12 [machine: 193] INFO     >>> 162.0 > IN: Job 10 arrived at Machine 3, current status processing, queue: [9, 10]
+21:17:12 [machine: 193] INFO     >>> 167.0 > IN: Job 7 arrived at Machine 1, current status idle, queue: [7]
+21:17:12 [machine: 170] INFO     >>> 167.0 > IDL off: Machine 1 replenished
+21:17:12 [machine: 138] DEBUG    >>> 167.0 > Passive. Machine 1 process Job 7, expected PT: 3, actual: 3
+21:17:12 [machine: 143] INFO     >>> 169.0 > OUT: Job 9 left Machine 3
+21:17:12 [machine: 138] DEBUG    >>> 169.0 > Passive. Machine 3 process Job 10, expected PT: 7, actual: 7
+21:17:12 [machine: 143] INFO     >>> 170.0 > OUT: Job 7 left Machine 1
+21:17:12 [machine: 162] INFO     >>> 170.0 > IDL on: Machine 1 became idle
+21:17:12 [machine: 193] INFO     >>> 172.0 > IN: Job 9 arrived at Machine 2, current status idle, queue: [9]
+21:17:12 [machine: 170] INFO     >>> 172.0 > IDL off: Machine 2 replenished
+21:17:12 [machine: 138] DEBUG    >>> 172.0 > Passive. Machine 2 process Job 9, expected PT: 5, actual: 5
+21:17:12 [machine: 193] INFO     >>> 173.0 > IN: Job 8 arrived at Machine 3, current status processing, queue: [10, 8]
+21:17:12 [job: 50 ] INFO     >>> 174.0 > Job 11 created, trajectory: [2 1 3 0], exp.pt: [4.0, 4.0, 5.0, 8.0], actual pt: [4.0, 4.0, 5.0, 8.0], due: 205.0
+21:17:12 [machine: 193] INFO     >>> 174.0 > IN: Job 11 arrived at Machine 2, current status processing, queue: [9, 11]
+21:17:12 [machine: 143] INFO     >>> 176.0 > OUT: Job 10 left Machine 3
+21:17:12 [machine: 138] DEBUG    >>> 176.0 > Passive. Machine 3 process Job 8, expected PT: 6, actual: 6
+21:17:12 [machine: 143] INFO     >>> 177.0 > OUT: Job 9 left Machine 2
+21:17:12 [machine: 138] DEBUG    >>> 177.0 > Passive. Machine 2 process Job 11, expected PT: 4, actual: 4
+21:17:12 [machine: 193] INFO     >>> 179.0 > IN: Job 7 arrived at Machine 3, current status processing, queue: [8, 7]
+21:17:12 [machine: 143] INFO     >>> 181.0 > OUT: Job 11 left Machine 2
+21:17:12 [machine: 162] INFO     >>> 181.0 > IDL on: Machine 2 became idle
+21:17:12 [machine: 143] INFO     >>> 182.0 > OUT: Job 8 left Machine 3
+21:17:12 [machine: 193] INFO     >>> 182.0 > IN: Job 10 arrived at Machine 2, current status idle, queue: [10]
+21:17:12 [machine: 138] DEBUG    >>> 182.0 > Passive. Machine 3 process Job 7, expected PT: 7, actual: 7
+21:17:12 [machine: 170] INFO     >>> 182.0 > IDL off: Machine 2 replenished
+21:17:12 [machine: 138] DEBUG    >>> 182.0 > Passive. Machine 2 process Job 10, expected PT: 6, actual: 6
+21:17:12 [machine: 193] INFO     >>> 183.0 > IN: Job 9 arrived at Machine 0, current status idle, queue: [9]
+21:17:12 [machine: 170] INFO     >>> 183.0 > IDL off: Machine 0 replenished
+21:17:12 [machine: 138] DEBUG    >>> 183.0 > Passive. Machine 0 process Job 9, expected PT: 7, actual: 7
+21:17:12 [machine: 143] INFO     >>> 188.0 > OUT: Job 10 left Machine 2
+21:17:12 [machine: 162] INFO     >>> 188.0 > IDL on: Machine 2 became idle
+21:17:12 [machine: 143] INFO     >>> 189.0 > OUT: Job 7 left Machine 3
+21:17:12 [machine: 162] INFO     >>> 189.0 > IDL on: Machine 3 became idle
+21:17:12 [machine: 193] INFO     >>> 189.0 > IN: Job 8 arrived at Machine 1, current status idle, queue: [8]
+21:17:12 [machine: 170] INFO     >>> 189.0 > IDL off: Machine 1 replenished
+21:17:12 [machine: 138] DEBUG    >>> 189.0 > Passive. Machine 1 process Job 8, expected PT: 5, actual: 5
+21:17:12 [machine: 143] INFO     >>> 190.0 > OUT: Job 9 left Machine 0
+21:17:12 [machine: 162] INFO     >>> 190.0 > IDL on: Machine 0 became idle
+21:17:12 [machine: 193] INFO     >>> 190.0 > IN: Job 11 arrived at Machine 1, current status processing, queue: [8, 11]
+21:17:12 [job: 50 ] INFO     >>> 193.0 > Job 12 created, trajectory: [3 2 0 1], exp.pt: [8.0, 4.0, 3.0, 8.0], actual pt: [8.0, 4.0, 3.0, 8.0], due: 225.0
+21:17:12 [machine: 193] INFO     >>> 193.0 > IN: Job 12 arrived at Machine 3, current status idle, queue: [12]
+21:17:12 [machine: 170] INFO     >>> 193.0 > IDL off: Machine 3 replenished
+21:17:12 [machine: 138] DEBUG    >>> 193.0 > Passive. Machine 3 process Job 12, expected PT: 8, actual: 8
+21:17:12 [machine: 143] INFO     >>> 194.0 > OUT: Job 8 left Machine 1
+21:17:12 [machine: 138] DEBUG    >>> 194.0 > Passive. Machine 1 process Job 11, expected PT: 4, actual: 4
+21:17:12 [job: 50 ] INFO     >>> 197.0 > Job 13 created, trajectory: [0 2 3 1], exp.pt: [6.0, 8.0, 6.0, 7.0], actual pt: [6.0, 8.0, 6.0, 7.0], due: 233.0
+21:17:12 [machine: 193] INFO     >>> 197.0 > IN: Job 8 arrived at Machine 2, current status idle, queue: [8]
+21:17:12 [machine: 193] INFO     >>> 197.0 > IN: Job 7 arrived at Machine 2, current status idle, queue: [8, 7]
+21:17:12 [machine: 193] INFO     >>> 197.0 > IN: Job 10 arrived at Machine 0, current status idle, queue: [10]
+21:17:12 [machine: 193] INFO     >>> 197.0 > IN: Job 13 arrived at Machine 0, current status idle, queue: [10, 13]
+21:17:12 [machine: 170] INFO     >>> 197.0 > IDL off: Machine 2 replenished
+21:17:12 [machine: 170] INFO     >>> 197.0 > IDL off: Machine 0 replenished
+21:17:12 [machine: 138] DEBUG    >>> 197.0 > Reactive. Machine 2 process Job 8, expected PT: 6, actual: 6
+21:17:12 [machine: 138] DEBUG    >>> 197.0 > Reactive. Machine 0 process Job 10, expected PT: 6, actual: 6
+21:17:12 [machine: 143] INFO     >>> 198.0 > OUT: Job 11 left Machine 1
+21:17:12 [machine: 162] INFO     >>> 198.0 > IDL on: Machine 1 became idle
+21:17:12 [machine: 193] INFO     >>> 198.0 > IN: Job 9 arrived at Machine 1, current status idle, queue: [9]
+21:17:12 [machine: 170] INFO     >>> 198.0 > IDL off: Machine 1 replenished
+21:17:12 [machine: 138] DEBUG    >>> 198.0 > Passive. Machine 1 process Job 9, expected PT: 6, actual: 6
